@@ -1,4 +1,4 @@
 import multiprocessing
 
-workers = 4
+workers = 2
 # workers = multiprocessing.cpu_count() * 2 + 1
