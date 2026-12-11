@@ -1,5 +1,5 @@
 services:
-  web:
+  imp-skizz-web:
     build:
       context: .
       dockerfile: Dockerfile
@@ -18,13 +18,13 @@ services:
         exec gunicorn website.wsgi --bind 0.0.0.0:8000 --access-logfile -
       "
 
-  worker:
+  imp-skizz-worker:
     build:
       context: .
       dockerfile: Dockerfile
     container_name: imp_skizz_podcast_worker
     depends_on:
-      - web
+      - imp-skizz-web
     env_file:
       - .env
     networks:
