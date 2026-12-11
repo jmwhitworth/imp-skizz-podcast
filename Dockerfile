@@ -14,7 +14,7 @@ COPY pyproject.toml uv.lock README.md ./
 RUN uv sync --locked --no-install-project --no-dev && rm -rf $UV_CACHE_DIR
 
 # Node build stage for static assets
-FROM node:22.21-slim AS nodebuilder
+FROM node:26.15-slim AS nodebuilder
 
 WORKDIR /app
 

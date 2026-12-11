@@ -3,6 +3,13 @@
     "version": "0.1.0",
     "private": true,
     "type": "module",
+    "devEngines": {
+        "runtime": {
+            "name": "node",
+            "version": "^26",
+            "onFail": "error"
+        }
+    },
     "scripts": {
         "dev": "vite",
         "build": "vite build",
@@ -25,5 +32,10 @@
     },
     "dependencies": {
         "htmx.org": "^2.0.10"
+    },
+    "allowScripts": {
+        "esbuild@0.25.12": true,
+        "fsevents@2.3.3": true,
+        "rustywind@0.26.0": true
     }
 }

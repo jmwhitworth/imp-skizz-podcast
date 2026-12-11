@@ -28,8 +28,7 @@ CSRF_TRUSTED_ORIGINS = [
 
 TASKS = {
     "default": {
-        "BACKEND": "django_tasks.backends.immediate.ImmediateBackend",
-        "ENQUEUE_ON_COMMIT": False,
+        "BACKEND": "django.tasks.backends.immediate.ImmediateBackend",
     },
 }
 

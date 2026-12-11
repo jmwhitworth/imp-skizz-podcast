@@ -1,5 +1,5 @@
 from django.core.mail import EmailMultiAlternatives
-from django_tasks import task
+from django.tasks import task
 
 
 @task()
